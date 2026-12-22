@@ -14,7 +14,7 @@ Jianhui Zhang<sup>1,2</sup> &nbsp; Zuyao Lin<sup>3,2</sup> &nbsp; Pengxin Xu<sup
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=flat&amp;labelColor=454545" height="22" alt="License: MIT"></a>
 </p>
 
-https://github.com/user-attachments/assets/48da17c0-5f50-49cd-83cc-b251b1f1aad6
+https://github.com/user-attachments/assets/f2fc33e7-db46-476e-92bc-3bd07a1a9363
 
 <p><strong>4LC caches visual representations of static and dynamic content for reuse across times and viewpoints.</strong></p>
 
